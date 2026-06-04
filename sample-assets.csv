@@ -1,0 +1,21 @@
+Asset Type,Account Type,Label,Current Value,Interest Rate/Expense Ratio,Monthly Payment/Income,Notes
+Cash,HYSA,High-Yield Savings Account,15000,4.5%,0,Emergency fund
+Cash,Checking,Checking Account,3500,0.01%,0,Operating cash
+Savings,Money Market,Money Market Fund,8000,4.75%,0,Short-term savings
+Retirement,Roth IRA,Roth IRA (Vanguard),45000,0.03%,500,VTI index fund
+Retirement,Traditional 401k,401k (Current Employer),120000,0.05%,1500,Employer match 3%
+Retirement,HSA,Health Savings Account,12000,0.04%,200,Triple tax-advantaged
+Investment,Taxable Brokerage,Individual Brokerage Account,85000,0.04%,800,VOO/VTI/BND mix
+Investment,Taxable Brokerage,Individual Stocks,15000,0,0,Tech concentration (VGT)
+Crypto,Self-Custody,Bitcoin,8000,0,0,5 BTC
+Crypto,Exchange,Ethereum,3500,0,0,2 ETH
+Real Estate,Primary Home,Primary Home,650000,3.5%,3200,Mortgage remaining: $450k
+Real Estate,Rental Property,Rental Property,280000,4.2%,1800,Income $1800/month
+Debt,Credit Card,Capital One Platinum,-2500,18.99%,100,Balance with interest
+Debt,Student Loans,Federal Student Loans,-35000,5.2%,400,10-year repayment plan
+Debt,Car Loan,Vehicle Loan,-22000,4.8%,450,48 months remaining
+DCA Position,Taxable Brokerage,Monthly VTI Investment,0,0.03%,500,Dollar-cost averaging
+DCA Position,Roth IRA,Annual Roth Contribution,0,0.03%,625,Annual $7500 max
+Real Estate,Vacation Home,Vacation Property,185000,0,500,Second home usage
+Investment,Bond Fund,Bond ETF (BND),25000,0.03%,0,40/60 stock/bond portfolio
+Investment,International Fund,International Equity (VXUS),12000,0.08%,0,Diversification
